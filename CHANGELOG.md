@@ -2,6 +2,12 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.41](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/compare/v1.0.40...v1.0.41) (2026-11-26)
+
+### :bug: Fixes
+
+* **deps:** update dependency doctrine/migrations to ^3.10.0 ([b0d4784](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/commit/b0d4784570924a316bffeca444a94ded44da9684))
+
 ## [1.0.40](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/compare/v1.0.39...v1.0.40) (2026-11-23)
 
 ### :bug: Fixes
