@@ -2,6 +2,12 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.43](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/compare/v1.0.42...v1.0.43) (2026-12-02)
+
+### :repeat: Chores
+
+* **deps:** update dependency infection/infection to ^0.35.15 ([61779b4](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/commit/61779b4d121d92c9db7f22aee5cf724ef39596d6))
+
 ## [1.0.42](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/compare/v1.0.41...v1.0.42) (2026-11-30)
 
 ### :repeat: Chores
