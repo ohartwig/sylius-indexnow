@@ -2,6 +2,12 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.44](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/compare/v1.0.43...v1.0.44) (2026-12-05)
+
+### :repeat: Chores
+
+* **deps:** update dependency phpstan/phpstan to ^2.4.0 ([0832f38](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/commit/0832f38d36e6cd173079938e10e4b3ec15438fcb))
+
 ## [1.0.43](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/compare/v1.0.42...v1.0.43) (2026-12-02)
 
 ### :repeat: Chores
