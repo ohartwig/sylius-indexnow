@@ -2,6 +2,16 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.45](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/compare/v1.0.44...v1.0.45) (2026-12-07)
+
+### :bug: Fixes
+
+* **deps:** update dependency guzzlehttp/psr7 to ^2.13.7 ([def9dc4](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/commit/def9dc4dbbae61789771034f9e8dfd94bd65c895))
+
+### :repeat: Chores
+
+* **deps:** update lefthook hook images ([9fc30af](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/commit/9fc30af2c42913ca9d4410c72d7457cde985e3d5))
+
 ## [1.0.44](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/compare/v1.0.43...v1.0.44) (2026-12-05)
 
 ### :repeat: Chores
