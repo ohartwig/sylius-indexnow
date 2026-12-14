@@ -2,6 +2,14 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.46](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/compare/v1.0.45...v1.0.46) (2026-12-14)
+
+### :repeat: Chores
+
+* **deps:** update dependency infection/infection to ^0.35.16 ([5a8524c](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/commit/5a8524cb70c92109941b5945db999c5538d88297))
+* **deps:** update lefthook hook images ([2597a5c](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/commit/2597a5c4f08cb8d30c1caf0ccc21ddb9700ac199))
+* **deps:** update dependency registry.ole-hartwig.eu/devops/images/franken-php/ci to v3.4.77-8.5 ([1c81e5e](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/commit/1c81e5eef44b40e34a3957ac242ea0836b8b6b7e))
+
 ## [1.0.45](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/compare/v1.0.44...v1.0.45) (2026-12-07)
 
 ### :bug: Fixes
