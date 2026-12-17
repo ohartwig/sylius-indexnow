@@ -2,6 +2,16 @@
 
 All notable changes are recorded here by the release tooling.
 
+## [1.0.47](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/compare/v1.0.46...v1.0.47) (2026-12-17)
+
+### :bug: Fixes
+
+* **deps:** update dependency guzzlehttp/psr7 to ^2.13.8 ([ba7d1ad](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/commit/ba7d1adc7dfd5ff7b535430d4824262774e11aec))
+
+### :repeat: Continuous Integrations
+
+* GitHub token for the mirror from OpenBao ([edaff0e](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/commit/edaff0e7aaada5ff7809dda522d56927d79effbe))
+
 ## [1.0.46](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-indexnow/compare/v1.0.45...v1.0.46) (2026-12-14)
 
 ### :repeat: Chores
